@@ -4,6 +4,8 @@ title = 'Phantom'
 theme = 'docstone'
 enableRobotsTXT = true
 enableGitInfo = true
+# Category and tag pages aren't used.
+disableKinds = ['taxonomy', 'term']
 
 # Site parameters
 [params]
