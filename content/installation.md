@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-02-25T23:04:28+08:00
 title: "Installation"
 description: "Install Phantom on your system. Available for macOS and Linux via Homebrew, binary download, or build from source."
 weight: 2

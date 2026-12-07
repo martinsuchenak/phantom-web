@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-02-25T23:04:28+08:00
 title: "Workflows & Examples"
 description: "Real-world usage patterns and recipes for Phantom."
 weight: 2

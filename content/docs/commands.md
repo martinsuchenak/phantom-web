@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-02-28T21:30:19+08:00
 title: "Commands Reference"
 description: "Complete reference for all Phantom CLI commands, flags, and options."
 weight: 1

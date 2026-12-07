@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-02-27T22:08:51+08:00
 title: "Configuration"
 description: "Configure Phantom with config files, hooks, templates, and environment variables."
 weight: 3

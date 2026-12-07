@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-07T21:09:39+08:00
 title: "Phantom"
 description: "Phantom gives every AI coding agent its own overlay filesystem and git branch, so several agents can work on one codebase in parallel without conflicts."
 ---
