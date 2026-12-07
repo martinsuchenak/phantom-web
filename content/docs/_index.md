@@ -1,11 +1,11 @@
 ---
 title: "What is Phantom?"
-description: "Phantom is a CLI tool for managing overlay filesystems to enable multiple AI agents to work on the same codebase in parallel without conflicts. Each agent gets its own isolated overlay with independent writes and its own git branch."
+description: "Phantom gives every AI coding agent its own overlay filesystem and git branch, so several agents can work on one codebase in parallel without conflicts."
 weight: 1
 ---
 
 
-### Quick Start
+## Quick Start
 
 If you haven't installed Phantom yet, follow the [Installation guide](/installation/).
 

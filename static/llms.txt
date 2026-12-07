@@ -10,27 +10,13 @@ Key features:
 - Overlay snapshots, cloning, merging, comparing
 - Single binary, no runtime dependencies beyond FUSE
 
-## Installation
-
-- [Homebrew](https://github.com/martinsuchenak/phantom#installation): `brew install martinsuchenak/tap/phantom`
-- [Binary Download](https://github.com/martinsuchenak/phantom/releases): Download from GitHub Releases
-- [Build from Source](https://github.com/martinsuchenak/phantom#build-from-source): Clone and run `make build`
-
-## Documentation
-
-- [Installation Guide](/installation/): Prerequisites and installation methods
-- [Getting Started](/docs/): Core concepts and basic workflow
-- [Commands Reference](/docs/commands/): All CLI commands, flags, and options
-- [Workflows & Examples](/docs/workflows/): Real-world usage patterns
-- [Configuration](/docs/configuration/): Config files, hooks, environment variables
-
-## Core Concepts
+Core concepts:
 
 - **Overlay**: A writable filesystem layer on top of the base project. Each overlay gets a unique mount point, git branch, and state.
 - **Agent**: Any CLI command that modifies files (e.g., `claude --print`, `aider`, `gemini`).
 - **Workflows**: Single agent (`run`), parallel agents (`run-all`), or sequential chain (`run-chain`).
 
-## Quick Start
+Quick start:
 
 ```bash
 # Install
@@ -49,7 +35,20 @@ phantom diff auth-feature
 phantom apply auth-feature --cleanup
 ```
 
+## Installation
+
+- [Homebrew](https://github.com/martinsuchenak/phantom#installation): `brew install martinsuchenak/tap/phantom`
+- [Binary Download](https://github.com/martinsuchenak/phantom/releases): Download from GitHub Releases
+- [Build from Source](https://github.com/martinsuchenak/phantom#build-from-source): Clone and run `make build`
+
+## Documentation
+
+- [Installation Guide](https://getphantom.dev/installation/): Prerequisites and installation methods
+- [Getting Started](https://getphantom.dev/docs/): Core concepts and basic workflow
+- [Commands Reference](https://getphantom.dev/docs/commands/): All CLI commands, flags, and options
+- [Workflows & Examples](https://getphantom.dev/docs/workflows/): Real-world usage patterns
+- [Configuration](https://getphantom.dev/docs/configuration/): Config files, hooks, environment variables
+
 ## Optional
 
 - [GitHub Repository](https://github.com/martinsuchenak/phantom): Source code and issue tracker
-- [TUI Dashboard](/docs/tui/): Interactive terminal UI reference

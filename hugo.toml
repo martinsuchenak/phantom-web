@@ -1,7 +1,9 @@
-baseURL = 'https://phantom.martinsuchenak.com/'
+baseURL = 'https://getphantom.dev/'
 languageCode = 'en-us'
 title = 'Phantom'
 theme = 'docstone'
+enableRobotsTXT = true
+enableGitInfo = true
 
 # Site parameters
 [params]
@@ -11,6 +13,24 @@ theme = 'docstone'
   version = 'latest'
   license = 'MIT'
   themeKey = 'phantom-theme'
+  # Docstone: sidebar on every page but the home page, and the home page's <title> (under ~65 characters).
+  sidebar = true
+  homeTitle = 'Phantom: run AI coding agents in parallel without conflicts'
+  # Who is behind the project, for structured data (JSON-LD) and the footer.
+  authorURL = 'https://github.com/martinsuchenak'
+  publisher = 'Adinko'
+  publisherURL = 'https://adinko.com/'
+  publisherLogo = 'https://adinko.com/brand/adinko-logo-4x.png'
+  operatingSystem = 'Linux, macOS'
+  offerFree = true
+
+  [[params.footerLinks]]
+    name = 'About Adinko'
+    url = 'https://adinko.com/about/'
+
+  [[params.footerLinks]]
+    name = 'Contact and issues'
+    url = 'https://github.com/martinsuchenak/phantom/issues'
 
   [[params.heroActions]]
     name = 'Get Started'
@@ -107,9 +127,6 @@ theme = 'docstone'
       url = '/docs/configuration/'
       weight = 3
 
-# Enable necessary features
-enableRobotsTXT = true
-enableGitInfo = true
 
 # Pagination
 paginate = 10
